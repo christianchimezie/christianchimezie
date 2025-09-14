@@ -6,7 +6,7 @@ I’m passionate about turning complex **data and AI concepts** into practical s
 
 🚀 **What I’m Working On**
 
-* Leading the development of **[PlotSense](https://github.com/)** – an open-source Python package bringing **explainable AI** into data visualization.
+* Leading the development of **[PlotSense](https://github.com/christianchimezie/PlotSenseAI)** – an open-source Python package bringing **explainable AI** into data visualization.
 * Exploring innovative ways to make AI more **transparent, accessible, and actionable** for data professionals.
 * Creating resources and talks on **AI in analytics, explainable AI, and the future of data-driven decision-making**.
 
@@ -25,7 +25,7 @@ I’m passionate about turning complex **data and AI concepts** into practical s
 I’m always open to discussions on data, AI, and building meaningful open-source projects.
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/christian-chimezie/)
-* 📝 Articles & Talks: *https://www.vanguardngr.com/2024/12/leveraging-artificial-intelligence-for-electricity-distribution-and-efficiency-tackling-nigerias-power-grid-challenges/)*
+* 📝 Articles & Talks: *([leveraging-artificial-intelligence-for-electricity-distribution-and-efficiency-tackling-nigerias-power-grid-challenges](https://www.vanguardngr.com/2024/12/leveraging-artificial-intelligence-for-electricity-distribution-and-efficiency-tackling-nigerias-power-grid-challenges/)*
 
 ---
 
